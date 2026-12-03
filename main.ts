@@ -25,7 +25,7 @@ if (!existsSync(src)) {
 }
 const head = readFileSync(src).subarray(0, 8);
 if (!head.equals(PNG_MAGIC)) {
-  console.error("entry.png is not a PNG file (bad magic bytes)");
+  console.error(`entry.png is not a PNG file (bad magic bytes): ${src}`);
   process.exit(1);
 }
 
